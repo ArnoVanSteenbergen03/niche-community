@@ -1,0 +1,139 @@
+.detail__title {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.detail__link {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  background: linear-gradient(45deg, #f093fb, #f5576c);
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(245, 87, 108, 0.3);
+  max-width: fit-content;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.detail__link:hover {
+  text-decoration: none;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(245, 87, 108, 0.4);
+}
+
+.detail__subtitle {
+  font-size: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  border-top: 2px solid #e2e8f0;
+  padding-top: 0.5rem;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-align: center;
+}
+
+.detail__info {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  padding: 1.2rem;
+}
+
+.detail__info strong {
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  margin-right: 0.8rem;
+}
+
+.detail__comment {
+  font-style: italic;
+  color: #718096;
+  margin-bottom: 1.5rem;
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.detail__comment:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 768px) {
+  .detail__title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .detail__link {
+    padding: 0.6rem 1.2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .detail__subtitle {
+    font-size: 1.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .detail__info {
+    font-size: 1rem;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .detail__info strong {
+    display: block;
+    margin-bottom: 0.3rem;
+    margin-right: 0;
+  }
+  
+  .detail__comment {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .detail__title {
+    font-size: 2.5rem;
+  }
+  
+  .detail__info {
+    font-size: 1.1rem;
+    padding: 1.1rem;
+  }
+  
+  .detail__subtitle {
+    font-size: 1.8rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .detail__info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  .detail__info strong {
+    min-width: 120px;
+    flex-shrink: 0;
+  }
+}
